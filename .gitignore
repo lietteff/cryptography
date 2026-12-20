@@ -1,0 +1,4 @@
+test-*/
+*.key
+*.kz
+__pycache__/
